@@ -1,5 +1,7 @@
 # Neural Networks and Deep Learning
 
+Which computations can a network represent, and which of them can training find? The review follows these questions through architecture, credit assignment, optimization and the numerical costs of executing the trained model.
+
 ## Overviews and approximation
 
 - **Perceptron** - Rosenblatt's probabilistic model of recognition, learning, and memory. Studies statistical separability and the capabilities and limitations of early neural systems. [Rosenblatt 1958](<https://doi.org/10.1037/h0042519> "The perceptron: A probabilistic model for information storage and organization in the brain.; Psychol. Rev.").
